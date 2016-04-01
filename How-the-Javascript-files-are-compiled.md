@@ -28,8 +28,9 @@ The `grunt concat:js` task compiles javascript files from each subfolder below `
 * core-pre.js
 * foo.js
 * bar.js
+* ...etc.js
 
-> Files in `/dev/js/assets/vendor` and below are never compiled by the grunt tasks. Use this directory for storing third-party libraries and the like. You can add files from this folder using a `config.inc` file as described below to include them in your application.
+> Files in `/dev/js/assets/vendor` and below are never compiled by the grunt tasks. Use this directory for storing third-party libraries that are not managed by NPM, Bower, etc. Rather than copy from the managed locations, simply add managed dependency files their folder location using a `config.inc` file as described below to include them in your application.
 
 ## Selecting Files for Compliation
 ### Using a config.inc file
